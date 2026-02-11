@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "workspace",
-    "slug": "workspace",
+    "name": "TripPair",
+    "slug": "trippair-prototype",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
