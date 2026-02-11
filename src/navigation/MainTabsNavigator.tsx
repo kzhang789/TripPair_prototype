@@ -1,6 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
-import { BottomTabNavigationProp, createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { useNavigation } from '@react-navigation/native';
+import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import React from 'react';
 import { StyleSheet, View } from 'react-native';
 
@@ -14,7 +15,7 @@ import { AppStackParamList, MainTabParamList } from './types';
 const Tab = createBottomTabNavigator<MainTabParamList>();
 
 export const MainTabsNavigator = () => {
-  const rootNavigation = useNavigation<BottomTabNavigationProp<AppStackParamList>>();
+  const rootNavigation = useNavigation<NativeStackNavigationProp<AppStackParamList>>();
 
   return (
     <View style={styles.container}>
